@@ -1,0 +1,14 @@
+numpy
+pandas
+requests
+xlrd
+openpyxl
+scipy
+plotly
+matplotlib
+googlemaps
+folium
+polyline
+shapely
+geojson
+geopandas
